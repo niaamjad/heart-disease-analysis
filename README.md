@@ -79,6 +79,9 @@ Dashboard components include:
 * Exercise-induced angina analysis.
 * Feature correlation visualization.
 
+![Heart Disease Dashboard](03_PowerBI_Dashboard/heart-dashboard-1.png)
+
+
 ## Key Findings
 
 The exploratory analysis identified several patterns in this dataset:
